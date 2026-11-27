@@ -77,42 +77,6 @@
     <!-- /wx-top-scene -->
 
 
-    <!-- ABOUT THE FOUNDER -->
-    <section class="wx-founder-section" id="founder">
-        <div class="container">
-            @php
-                $founderName = $home->founder_name ?: 'Mr. Rabindra Goenka';
-                $founderRole = $home->founder_designation ?: '~ Founder & CEO';
-                $founderIntro = $home->founder_intro ?: 'Mr. Rabindra Goenka, Founder & CEO of Weather Ultima, brings together a deep passion for meteorology with a commitment to making weather knowledge more accessible and meaningful.';
-                $founderParagraphs = $home->founder_paragraphs ?: [
-                    'As a weather forecaster, analyst and interpreter, his journey has been driven by a simple belief — understanding weather is not just about predicting what comes next, but about helping people prepare, adapt and make informed decisions.',
-                    'With his experience in weather analysis and teaching Geography, Mr. Goenka continues to champion a more informed approach to understanding our atmosphere, climate and the forces that shape our everyday lives.',
-                ];
-            @endphp
-            <div class="wx-founder-card">
-                <div class="wx-founder-photo wow fadeInLeft" data-wow-duration="1s">
-                    <img src="{{ $home->founder_image_url ?? asset('material/images/owner_img.png') }}" alt="{{ $founderName }}" />
-                    <p class="wx-founder-name">{{ $founderName }}</p>
-                    <p class="wx-founder-role">{{ $founderRole }}</p>
-                </div>
-                <div class="wx-founder-divider" aria-hidden="true"></div>
-                <div class="wx-founder-content wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.2s">
-                    <span class="wx-founder-eyebrow">About the Founder</span>
-                    <p>{{ $founderIntro }}</p>
-                    @foreach ($founderParagraphs as $paragraph)
-                        <p>{{ $paragraph }}</p>
-                    @endforeach
-                    @if ($home->founder_signature_url)
-                        <img src="{{ $home->founder_signature_url }}" alt="{{ $founderName }} signature" class="wx-founder-signature" />
-                    @endif
-                    <a href="{{ route('about') }}" class="wx-founder-btn"
-                        >Read More <i class="fa-solid fa-arrow-right"></i
-                    ></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- WEATHER STATION -->
     <section class="wx-station-section" id="station">
         <div class="container">
@@ -178,6 +142,44 @@
             </div>
         </div>
     </section>
+    
+    <!-- ABOUT THE FOUNDER -->
+    <section class="wx-founder-section" id="founder">
+        <div class="container">
+            @php
+                $founderName = $home->founder_name ?: 'Mr. Rabindra Goenka';
+                $founderRole = $home->founder_designation ?: '~ Founder & CEO';
+                $founderIntro = $home->founder_intro ?: 'Mr. Rabindra Goenka, Founder & CEO of Weather Ultima, brings together a deep passion for meteorology with a commitment to making weather knowledge more accessible and meaningful.';
+                $founderParagraphs = $home->founder_paragraphs ?: [
+                    'As a weather forecaster, analyst and interpreter, his journey has been driven by a simple belief — understanding weather is not just about predicting what comes next, but about helping people prepare, adapt and make informed decisions.',
+                    'With his experience in weather analysis and teaching Geography, Mr. Goenka continues to champion a more informed approach to understanding our atmosphere, climate and the forces that shape our everyday lives.',
+                ];
+            @endphp
+            <div class="wx-founder-card">
+                <div class="wx-founder-photo wow fadeInLeft" data-wow-duration="1s">
+                    <img src="{{ $home->founder_image_url ?? asset('material/images/owner_img.png') }}" alt="{{ $founderName }}" />
+                    <p class="wx-founder-name">{{ $founderName }}</p>
+                    <p class="wx-founder-role">{{ $founderRole }}</p>
+                </div>
+                <div class="wx-founder-divider" aria-hidden="true"></div>
+                <div class="wx-founder-content wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.2s">
+                    <span class="wx-founder-eyebrow">About the Founder</span>
+                    <p>{{ $founderIntro }}</p>
+                    @foreach ($founderParagraphs as $paragraph)
+                        <p>{{ $paragraph }}</p>
+                    @endforeach
+                    @if ($home->founder_signature_url)
+                        <img src="{{ $home->founder_signature_url }}" alt="{{ $founderName }} signature" class="wx-founder-signature" />
+                    @endif
+                    <a href="{{ route('about') }}" class="wx-founder-btn"
+                        >Read More <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
 
     <!-- STATS BANNER -->
     <section class="wx-stats-section mt-5" id="stats">
