@@ -668,15 +668,16 @@ body {
 /* ---------- About the founder ---------- */
 .wx-founder-section {
     position: relative;
-    margin-top: -130px;
     padding-bottom: 70px;
     z-index: 2;
 }
 
 @media (max-width: 767px) {
     .wx-founder-section {
-        margin-top: -90px;
         padding-bottom: 50px;
+    }
+    .wx-station-section{
+        margin-top: -90px;
     }
 }
 
@@ -966,6 +967,7 @@ body {
 /* ---------- Weather station ---------- */
 .wx-station-section {
     padding: 20px 0 0px;
+    margin-top: -130px;
 }
 
 .wx-station-card {
